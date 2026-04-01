@@ -1,0 +1,1194 @@
+{
+  "Primary": {
+    "Light": {
+      "Blue-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Light.300}"
+      },
+      "Blue-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+      },
+      "Bright-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Light.1000}"
+      },
+      "Bright-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Light.300}"
+      },
+      "Dark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+      },
+      "Dark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Light.450}"
+      },
+      "Dark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Light.100}"
+      },
+      "Bright-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Light.100}"
+      },
+      "Blue-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Light.80}"
+      }
+    },
+    "Dark": {
+      "Blue-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Dark.1000}"
+      },
+      "Blue-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Dark.300}"
+      },
+      "Blue-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Mobily Blue.Dark.80}"
+      },
+      "Bright-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Dark.1000}"
+      },
+      "Bright-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Dark.500}"
+      },
+      "Bright-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Bright Blue.Dark.100}"
+      },
+      "Dark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Dark.1000}"
+      },
+      "Dark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Dark.300}"
+      },
+      "Dark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Consumer Brand.Dark Blue.Dark.100}"
+      }
+    }
+  },
+  "Success": {
+    "Light": {
+      "Green-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Jade.Light.1000}"
+      },
+      "Green-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Jade.Light.100}"
+      }
+    },
+    "Right": {
+      "Green-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Jade.Dark.1000}"
+      },
+      "Green-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Jade.Dark.100}"
+      }
+    }
+  },
+  "Information": {
+    "Light": {
+      "Blue-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Teal.Light.1000}"
+      },
+      "Blue-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Teal.Light.100}"
+      }
+    },
+    "Dark": {
+      "Blue-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Teal.Dark.1000}"
+      },
+      "Blue-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Teal.Dark.100}"
+      }
+    }
+  },
+  "Warning": {
+    "Light": {
+      "Orange-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Amber.Light.1000}"
+      },
+      "Orange-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Amber.Light.100}"
+      }
+    },
+    "Dark": {
+      "Orange-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Amber.Dark.1000}"
+      },
+      "Orange-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Amber.Dark.100}"
+      }
+    }
+  },
+  "Error": {
+    "Light": {
+      "Red-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Red.Light.1000}"
+      },
+      "Red-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Red.Light.100}"
+      }
+    },
+    "Dark": {
+      "Red-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Red.Dark.1000}"
+      },
+      "Red-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{System.Red.Dark.100}"
+      }
+    }
+  },
+  "Neutral Solid": {
+    "Light": {
+      "NeutralDark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.700}"
+      },
+      "NeutralDark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.300}"
+      },
+      "NeutralDark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.200}"
+      },
+      "NeutralLight-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.100}"
+      },
+      "NeutralLight-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.50}"
+      },
+      "NeutralLight-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Light.0}"
+      }
+    },
+    "Dark": {
+      "NeutralDark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.1000}"
+      },
+      "NeutralDark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.800}"
+      },
+      "NeutralDark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.500}"
+      },
+      "NeutralLight-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.100}"
+      },
+      "NeutralLight-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.50}"
+      },
+      "NeutralLight-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Solids.Dark.0}"
+      }
+    }
+  },
+  "Neutral Alpha": {
+    "Light": {
+      "NeutralDark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.1000}"
+      },
+      "NeutralDark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.800}"
+      },
+      "NeutralDark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.500}"
+      },
+      "NeutralLight-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.400}"
+      },
+      "NeutralLight-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.200}"
+      },
+      "NeutralLight-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Light.80}"
+      }
+    },
+    "Dark": {
+      "NeutralDark-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.1000}"
+      },
+      "NeutralDark-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.600}"
+      },
+      "NeutralDark-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.500}"
+      },
+      "NeutralLight-Strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.400}"
+      },
+      "NeutralLight-Weak": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.200}"
+      },
+      "NeutralLight-Weaker": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.hiddenFromPublishing": true
+        },
+        "$type": "color",
+        "$value": "{Neutrals Alpha.Dark.80}"
+      }
+    }
+  },
+  "Gradients": {
+    "Fills": {
+      "Consumer": {
+        "Dark-Mobily": {
+          "Bkg-2-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Bkg-2-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          }
+        },
+        "Bright-Mobiy": {
+          "Bkg-1-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Bright Blue.Light.1000}"
+          },
+          "Bkg-1-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          }
+        },
+        "Dark-Mobily-Bright": {
+          "Bkg-3-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Bkg-3-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-3-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Bright Blue.Light.1000}"
+          }
+        }
+      },
+      "Pay": {
+        "Bright-Mobiy": {
+          "Bkg-1-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Bright Blue.Light.1000}"
+          },
+          "Bkg-1-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          }
+        },
+        "Dark-Mobily": {
+          "Bkg-2-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Bkg-2-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          }
+        },
+        "Dark-Mobily-Bright": {
+          "Bkg-3-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Dark Green.Light.1000}"
+          },
+          "Bkg-3-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-3-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Green.Light.1000}"
+          }
+        },
+        "Mobily-Bright-Trans": {
+          "Overlay-1-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Overlay-1-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Green.Light.100}"
+          },
+          "Overlay-1-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "#00e66e00"
+          }
+        }
+      },
+      "Gamers": {
+        "Dark-Mobily-Bright": {
+          "Bkg-3-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-3-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Bkg-3-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Yellow.Light.1000}"
+          }
+        },
+        "Mobily-Bright-Trans": {
+          "Overlay-1-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Yellow.Light.1000}"
+          },
+          "Overlay-1-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Overlay-1-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Neutrals Alpha.Light.1000}"
+          }
+        }
+      },
+      "TV": {
+        "Dark-Mobily-Bright": {
+          "Bkg-3-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Orange.Light.1000}"
+          },
+          "Bkg-3-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-3-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          }
+        },
+        "Mobily-Dark": {
+          "Bkg-2-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-2-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Burgundy.Dark.1000}"
+          },
+          "Bkg-2-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          }
+        }
+      },
+      "RAQI": {
+        "Dark-Mobily-Bright": {
+          "Bkg-3-001": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+          },
+          "Bkg-3-002": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Consumer Brand.Dark Blue.Light.1000}"
+          },
+          "Bkg-3-003": {
+            "$extensions": {
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.hiddenFromPublishing": true
+            },
+            "$type": "color",
+            "$value": "{Sub Brands.Burgundy.Light.1000}"
+          }
+        }
+      }
+    },
+    "Typography": {
+      "Heading": {
+        "Txt-1-001": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Neutrals Solids.Light.0}"
+        },
+        "Txt-1-002": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Bright Blue.Light.1000}"
+        }
+      }
+    }
+  },
+  "Subrand": {
+    "Pay": {
+      "Light": {
+        "Blue-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Light.1000}"
+        },
+        "Blue-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Light.300}"
+        },
+        "Blue-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Light.80}"
+        },
+        "Bright-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Light.1000}"
+        },
+        "Bright-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Light.300}"
+        },
+        "Bright-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Dark.100}"
+        },
+        "Dark-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Dark Green.Dark.1000}"
+        },
+        "Dark-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Dark Green.Light.300}"
+        },
+        "Dark-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Dark Green.Light.100}"
+        }
+      },
+      "Dark": {
+        "Blue-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Dark.1000}"
+        },
+        "Blue-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Dark.300}"
+        },
+        "Blue-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Mobily Blue.Dark.80}"
+        },
+        "Bright-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Dark.1000}"
+        },
+        "Bright-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Dark.300}"
+        },
+        "Bright-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Sub Brands.Green.Dark.100}"
+        },
+        "Dark-Strong": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Dark Blue.Dark.1000}"
+        },
+        "Dark-Weak": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Dark Blue.Dark.300}"
+        },
+        "Dark-Weaker": {
+          "$extensions": {
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.hiddenFromPublishing": true
+          },
+          "$type": "color",
+          "$value": "{Consumer Brand.Dark Blue.Dark.100}"
+        }
+      }
+    }
+  }
+}

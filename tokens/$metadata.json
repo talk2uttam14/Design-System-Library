@@ -1,0 +1,20 @@
+{
+  "tokenSetOrder": [
+    "global",
+    "Foundation",
+    "Brand/Main brand",
+    "Alias/MobilyConsumer",
+    "Mapped/Light",
+    "Mapped/Dark",
+    "Layout/Mode 1",
+    "Typography/Desktop",
+    "Typography/Mobile",
+    "Typography/Tablet",
+    "Spacing and Radius/Compact",
+    "Spacing and Radius/Roomy",
+    "Grids/Desktop",
+    "Grids/Tablet",
+    "Grids/Mobile",
+    "Components/Components"
+  ]
+}

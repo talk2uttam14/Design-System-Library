@@ -1,0 +1,314 @@
+{
+  "Accordion": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "paddingVertical": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{Spacing.xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "bgColor": {
+      "$type": "color",
+      "$value": "{Surface.Raised}",
+      "$extensions": { "com.figma.scopes": ["FRAME_FILL"] }
+    },
+    "borderColor": {
+      "$type": "color",
+      "$value": "{Stroke.Weak}",
+      "$extensions": { "com.figma.scopes": ["STROKE_COLOR"] }
+    }
+  },
+  "Button": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "999px",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "heightLarge": {
+      "$type": "dimension",
+      "$value": "{Spacing.3xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "heightMedium": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "heightSmall": {
+      "$type": "dimension",
+      "$value": "{Spacing.xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "Chip": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.s}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "paddingVertical": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "Card": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.s}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{Spacing.xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    }
+  },
+  "Alert": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "paddingVerticalSmall": {
+      "$type": "dimension",
+      "$value": "{Spacing.xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "paddingVerticalLarge": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    }
+  },
+  "TextInput": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "{Spacing.3xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "borderWidthFocus": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "Toggle": {
+    "trackWidth": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "trackHeight": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "999px",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    }
+  },
+  "Checkbox": {
+    "size": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.2xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1.4px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "RadioButton": {
+    "size": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "borderWidth": {
+      "$type": "dimension",
+      "$value": "1.4px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "Tab": {
+    "height": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xl}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "indicatorHeight": {
+      "$type": "dimension",
+      "$value": "{Spacing.3xs}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "ProgressBar": {
+    "height": {
+      "$type": "dimension",
+      "$value": "{Spacing.2xs}",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "999px",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    }
+  },
+  "Tooltip": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "paddingHorizontal": {
+      "$type": "dimension",
+      "$value": "{Spacing.s}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "paddingVertical": {
+      "$type": "dimension",
+      "$value": "{Spacing.xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    }
+  },
+  "PromoCard": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.m}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{Spacing.m}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{Spacing.xs}",
+      "$extensions": { "com.figma.scopes": ["GAP"] }
+    }
+  },
+  "Divider": {
+    "height": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  },
+  "Skeleton": {
+    "cornerRadius": {
+      "$type": "dimension",
+      "$value": "{Corner-Radius.xs}",
+      "$extensions": { "com.figma.scopes": ["CORNER_RADIUS"] }
+    }
+  },
+  "Icon": {
+    "sizeSmall": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "sizeMedium": {
+      "$type": "dimension",
+      "$value": "14px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    },
+    "sizeLarge": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$extensions": { "com.figma.scopes": ["WIDTH_HEIGHT"] }
+    }
+  }
+}

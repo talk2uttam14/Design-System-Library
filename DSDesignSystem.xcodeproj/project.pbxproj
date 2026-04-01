@@ -1,0 +1,168 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5C530451EFB4A547653A417A /* ComponentCatalog.swift */ = {isa = PBXBuildFile; fileRef = F1F7C6405B77E19607FBC9C4; };
+		1B658A4029E2A7C98ED07DAE /* ComponentListView.swift */ = {isa = PBXBuildFile; fileRef = 4668BBC2142CC04849E39FEB; };
+		ED7A0032C73F6E0A6A77A329 /* ComponentRenderer.swift */ = {isa = PBXBuildFile; fileRef = C6155C4231EDAD39DA7730C2; };
+		BB7598B5E9625BB2944BEE59 /* DSAccordion.swift */ = {isa = PBXBuildFile; fileRef = 9D8E3A298C795815483EA0F5; };
+		6D323B45741A3AA570A08C89 /* DSAlerts.swift */ = {isa = PBXBuildFile; fileRef = CA4F280AF6DB923C59AEC3F7; };
+		EB2E065F43B1593A08E66980 /* DSBreadcrumbs.swift */ = {isa = PBXBuildFile; fileRef = 4F51F59D8F54F1921EC61B83; };
+		5CE91009D2D551CB09644FAA /* DSButtonGroup.swift */ = {isa = PBXBuildFile; fileRef = 3690CC287F77F27795305C78; };
+		C3173C9F89EE1900416BED3B /* DSIconButtons.swift */ = {isa = PBXBuildFile; fileRef = 3F07682AE39EACBF768317FC; };
+		84976538B5714DFD8931E6A5 /* DSButtons.swift */ = {isa = PBXBuildFile; fileRef = 714ECE10B5AA580A6C5BFC78; };
+		467EC100BDC37E2B020A677C /* DSCheckboxes.swift */ = {isa = PBXBuildFile; fileRef = 7A8EB24875397636FD957FD9; };
+		1809B972766F4235589125A9 /* DSChips.swift */ = {isa = PBXBuildFile; fileRef = D933BDFBA31986E053E28EB2; };
+		353B03FEEE7F8180F6F2B3DF /* DSDataCard.swift */ = {isa = PBXBuildFile; fileRef = 7ECB19A495C8AAE85977B33E; };
+		1914F0EC8650507C77DFE3BC /* DSInfoList.swift */ = {isa = PBXBuildFile; fileRef = D03C1DF93EDC846D266769C0; };
+		742D8E8E4146AEF6FB427FC2 /* DSLoader.swift */ = {isa = PBXBuildFile; fileRef = 1178AD57EE39B5F9385558C2; };
+		8D11D6410900ADB68A8D5E2C /* DSSkeleton.swift */ = {isa = PBXBuildFile; fileRef = DCB0AB496FCA270CD5E5B58A; };
+		DA47DF4AF9FBACC5CF771167 /* DSNumberedLine.swift */ = {isa = PBXBuildFile; fileRef = BB994C88285C5AA58C749ED2; };
+		AFA3E45F976CA1800846743F /* DSNumericalInput.swift */ = {isa = PBXBuildFile; fileRef = 9505CA1F0E855A8A7117481F; };
+		D5B6A0969BED270C77EA00C4 /* DSPagination.swift */ = {isa = PBXBuildFile; fileRef = BF34CD17E37F19D88D98EE9F; };
+		37E71A3C398F9A715B15852A /* DSProgressBar.swift */ = {isa = PBXBuildFile; fileRef = 088C46C961480FFF907E373E; };
+		6080E564FADCFAE08C88874E /* DSRadioButtons.swift */ = {isa = PBXBuildFile; fileRef = 0AE9C854E26F79A8EB4BBD3E; };
+		D3F8D7718454D4DDBB6B737D /* DSSectionList.swift */ = {isa = PBXBuildFile; fileRef = E155996448800D38633A0F35; };
+		D697E991444F1CF207C91D25 /* DSSlider.swift */ = {isa = PBXBuildFile; fileRef = 6F973144DE716EDB043166B0; };
+		CC4784C97EF74728FEA3EC2C /* DSStepper.swift */ = {isa = PBXBuildFile; fileRef = 87B38701F49C0682A08A12DD; };
+		B2EAD6CBF4C61A2C9ED0BA50 /* DSTabs.swift */ = {isa = PBXBuildFile; fileRef = EA3305452A8957184579BF55; };
+		F139275D6B24B418AC2BF703 /* DSTags.swift */ = {isa = PBXBuildFile; fileRef = 3610299D30CF87337C5303D3; };
+		290CCBC33C8CC821FE1A26DD /* DSTextInputs.swift */ = {isa = PBXBuildFile; fileRef = C230268A1CD3CB7A71EB060A; };
+		D5D7216487DAC7F02380A697 /* DSToggle.swift */ = {isa = PBXBuildFile; fileRef = 879E51498C9157B3E5E46888; };
+		AA24604462ED776BB0A706F2 /* DSTooltips.swift */ = {isa = PBXBuildFile; fileRef = 4DF8ED6DFA3DE70709115DFF; };
+		736086A5DDA7712923F58065 /* ColorConfig.swift */ = {isa = PBXBuildFile; fileRef = F0789837037FDCEF23735829; };
+		DBA96916CA1A0DF4277BCB2C /* DesignConfig.swift */ = {isa = PBXBuildFile; fileRef = 338946A9EC41D50098D5E8F0; };
+		5A1A8CF3C9C999F461D052D9 /* DSDesignSystemApp.swift */ = {isa = PBXBuildFile; fileRef = 54F224C8C31C8C0C7179E783; };
+		246C5FF7E15E2BD8F5B78C7F /* DesignSystem.swift */ = {isa = PBXBuildFile; fileRef = B29740644B2405767A954E13; };
+		682AA928FC5236B86F7C5F71 /* DSVariables.swift */ = {isa = PBXBuildFile; fileRef = DC44EC0FAC6E32C86156463E; };
+		5E1A87CEDAB3189B7ACF7894 /* HomeView.swift */ = {isa = PBXBuildFile; fileRef = AEE3C1C02BCEA353E961BAFE; };
+		850111408FF65309A9A508A2 /* HomeViewModel.swift */ = {isa = PBXBuildFile; fileRef = 6D035ED2020C5EB37E0FD305; };
+		FCD52B2927E4DA2ED1D448BA /* DSReusableComponents.swift */ = {isa = PBXBuildFile; fileRef = E34347A1AD7E84EEB2597576; };
+		0567DE99F852261FF498F2E8 /* Theme.swift */ = {isa = PBXBuildFile; fileRef = 31F04107A90E20E34727A22C; };
+		95F893ABF8DE2704294E63B9 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 358924C419ED52B84228412A; };
+		13422BF251392DE8E43A0955 /* master-design-system.json */ = {isa = PBXBuildFile; fileRef = 91E5AEBDCC49523BC22DCED2; };
+		1F2E3D4C5B6A7B8C9D0E1F2A /* DSPromoCards.swift */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E1F2; };
+		2F3E4D5C6B7A8B9C0D1E2F3A /* DSCarouselNavigation.swift */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F6A7B8C9D0E1F2A3; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BD54D6553C728CF0A931EDF8 /* DSDesignSystem.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DSDesignSystem.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1F7C6405B77E19607FBC9C4 /* ComponentCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentCatalog.swift; sourceTree = "<group>"; };
+		4668BBC2142CC04849E39FEB /* ComponentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentListView.swift; sourceTree = "<group>"; };
+		C6155C4231EDAD39DA7730C2 /* ComponentRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentRenderer.swift; sourceTree = "<group>"; };
+		9D8E3A298C795815483EA0F5 /* DSAccordion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSAccordion.swift; sourceTree = "<group>"; };
+		CA4F280AF6DB923C59AEC3F7 /* DSAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSAlerts.swift; sourceTree = "<group>"; };
+		4F51F59D8F54F1921EC61B83 /* DSBreadcrumbs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSBreadcrumbs.swift; sourceTree = "<group>"; };
+		3690CC287F77F27795305C78 /* DSButtonGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButtonGroup.swift; sourceTree = "<group>"; };
+		3F07682AE39EACBF768317FC /* DSIconButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSIconButtons.swift; sourceTree = "<group>"; };
+		714ECE10B5AA580A6C5BFC78 /* DSButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSButtons.swift; sourceTree = "<group>"; };
+		7A8EB24875397636FD957FD9 /* DSCheckboxes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSCheckboxes.swift; sourceTree = "<group>"; };
+		D933BDFBA31986E053E28EB2 /* DSChips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSChips.swift; sourceTree = "<group>"; };
+		7ECB19A495C8AAE85977B33E /* DSDataCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSDataCard.swift; sourceTree = "<group>"; };
+		D03C1DF93EDC846D266769C0 /* DSInfoList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSInfoList.swift; sourceTree = "<group>"; };
+		1178AD57EE39B5F9385558C2 /* DSLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSLoader.swift; sourceTree = "<group>"; };
+		DCB0AB496FCA270CD5E5B58A /* DSSkeleton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSkeleton.swift; sourceTree = "<group>"; };
+		BB994C88285C5AA58C749ED2 /* DSNumberedLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSNumberedLine.swift; sourceTree = "<group>"; };
+		9505CA1F0E855A8A7117481F /* DSNumericalInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSNumericalInput.swift; sourceTree = "<group>"; };
+		BF34CD17E37F19D88D98EE9F /* DSPagination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPagination.swift; sourceTree = "<group>"; };
+		088C46C961480FFF907E373E /* DSProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSProgressBar.swift; sourceTree = "<group>"; };
+		0AE9C854E26F79A8EB4BBD3E /* DSRadioButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSRadioButtons.swift; sourceTree = "<group>"; };
+		E155996448800D38633A0F35 /* DSSectionList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSectionList.swift; sourceTree = "<group>"; };
+		6F973144DE716EDB043166B0 /* DSSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSlider.swift; sourceTree = "<group>"; };
+		87B38701F49C0682A08A12DD /* DSStepper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSStepper.swift; sourceTree = "<group>"; };
+		EA3305452A8957184579BF55 /* DSTabs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTabs.swift; sourceTree = "<group>"; };
+		3610299D30CF87337C5303D3 /* DSTags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTags.swift; sourceTree = "<group>"; };
+		C230268A1CD3CB7A71EB060A /* DSTextInputs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTextInputs.swift; sourceTree = "<group>"; };
+		879E51498C9157B3E5E46888 /* DSToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSToggle.swift; sourceTree = "<group>"; };
+		4DF8ED6DFA3DE70709115DFF /* DSTooltips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTooltips.swift; sourceTree = "<group>"; };
+		F0789837037FDCEF23735829 /* ColorConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorConfig.swift; sourceTree = "<group>"; };
+		338946A9EC41D50098D5E8F0 /* DesignConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignConfig.swift; sourceTree = "<group>"; };
+		54F224C8C31C8C0C7179E783 /* DSDesignSystemApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSDesignSystemApp.swift; sourceTree = "<group>"; };
+		B29740644B2405767A954E13 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		DC44EC0FAC6E32C86156463E /* DSVariables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSVariables.swift; sourceTree = "<group>"; };
+		AEE3C1C02BCEA353E961BAFE /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		6D035ED2020C5EB37E0FD305 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		E34347A1AD7E84EEB2597576 /* DSReusableComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSReusableComponents.swift; sourceTree = "<group>"; };
+		31F04107A90E20E34727A22C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		358924C419ED52B84228412A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		91E5AEBDCC49523BC22DCED2 /* master-design-system.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "master-design-system.json"; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* DSPromoCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSPromoCards.swift; sourceTree = "<group>"; };
+		B2C3D4E5F6A7B8C9D0E1F2A3 /* DSCarouselNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSCarouselNavigation.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = { isa = PBXGroup; children = ( 1369CE758DE91ECD50B7E938, B88D7E26791946AEFDCC8BB7, ); sourceTree = "<group>"; };
+		B88D7E26791946AEFDCC8BB7 = { isa = PBXGroup; children = ( BD54D6553C728CF0A931EDF8, ); name = Products; sourceTree = "<group>"; };
+		1369CE758DE91ECD50B7E938 = { isa = PBXGroup; children = ( F1F7C6405B77E19607FBC9C4, 4668BBC2142CC04849E39FEB, C6155C4231EDAD39DA7730C2, 54F224C8C31C8C0C7179E783, B29740644B2405767A954E13, AEE3C1C02BCEA353E961BAFE, 6D035ED2020C5EB37E0FD305, 31F04107A90E20E34727A22C, 175FC4B68CCA7887B4026B2D, FC1A8818F8805D28F3E6F6DF, 1B5E40CA0FE9DFA9E7BCAB79, 424EA1552D364DE8410D3278, 358924C419ED52B84228412A, 91E5AEBDCC49523BC22DCED2, ); path = DSDesignSystem; sourceTree = "<group>"; };
+		175FC4B68CCA7887B4026B2D = { isa = PBXGroup; children = ( F0789837037FDCEF23735829, 338946A9EC41D50098D5E8F0, ); path = Configuration; sourceTree = "<group>"; };
+		FC1A8818F8805D28F3E6F6DF = { isa = PBXGroup; children = ( E34347A1AD7E84EEB2597576, ); path = Shared; sourceTree = "<group>"; };
+		1B5E40CA0FE9DFA9E7BCAB79 = { isa = PBXGroup; children = ( DC44EC0FAC6E32C86156463E, ); path = DesignTokens; sourceTree = "<group>"; };
+		424EA1552D364DE8410D3278 = { isa = PBXGroup; children = ( 337F4EA0F0E034D8E58C75DA, C99739A0224D2F225CB83B0A, F244466C22B577B331337D9F, 4EFAC102375BDF90BC1BFF6A, 78AFCEFF3BA0DAD4DDB25ABD, 369CF9448DBF1B788E97E399, 777D319ED03409DEB46E0D00, 7C77F00C21D219C65BA6DE3A, 4C078F906B72EB48E2BAF771, 1DA0E97912496CA2F85536C8, 7256A9EEB49473253B45ADC3, 3055F599857EFE32C81EA452, 9ED889BC4C7D20B3C17E7783, 17FAA206EC966E6B511A9EAF, E6FAA43309A5888B89BEDB8A, 8C9D9073A8069522FB9F2423, 92F54C6BD8ACB56A4EF7E6FB, 23370D81E6D115DEBFC71853, B55BB5B8EF749631D3C62CB3, B2B90BE00CD5F276C3A980D1, D40CA55F573DF081BB1F2410, CCFD80D8562FBC0044330A05, F7B045A7026A172C98585E6D, D48AAB722457F7BE978CC13F, F514B984C8FAAC687CD2D13E, 2A3B4C5D6E7F8A9B0C1D2E3F, 3A4B5C6D7E8F9A0B1C2D3E4F, ); path = Components; sourceTree = "<group>"; };
+		337F4EA0F0E034D8E58C75DA = { isa = PBXGroup; children = ( 9D8E3A298C795815483EA0F5, ); path = DSAccordion; sourceTree = "<group>"; };
+		C99739A0224D2F225CB83B0A = { isa = PBXGroup; children = ( CA4F280AF6DB923C59AEC3F7, ); path = DSAlerts; sourceTree = "<group>"; };
+		F244466C22B577B331337D9F = { isa = PBXGroup; children = ( 4F51F59D8F54F1921EC61B83, ); path = DSBreadcrumbs; sourceTree = "<group>"; };
+		4EFAC102375BDF90BC1BFF6A = { isa = PBXGroup; children = ( 3690CC287F77F27795305C78, ); path = DSButtonGroup; sourceTree = "<group>"; };
+		78AFCEFF3BA0DAD4DDB25ABD = { isa = PBXGroup; children = ( 3F07682AE39EACBF768317FC, ); path = DSButtonIcon; sourceTree = "<group>"; };
+		369CF9448DBF1B788E97E399 = { isa = PBXGroup; children = ( 714ECE10B5AA580A6C5BFC78, ); path = DSButtons; sourceTree = "<group>"; };
+		777D319ED03409DEB46E0D00 = { isa = PBXGroup; children = ( 7A8EB24875397636FD957FD9, ); path = DSCheckboxes; sourceTree = "<group>"; };
+		7C77F00C21D219C65BA6DE3A = { isa = PBXGroup; children = ( D933BDFBA31986E053E28EB2, ); path = DSChips; sourceTree = "<group>"; };
+		4C078F906B72EB48E2BAF771 = { isa = PBXGroup; children = ( 7ECB19A495C8AAE85977B33E, ); path = DSDataCard; sourceTree = "<group>"; };
+		1DA0E97912496CA2F85536C8 = { isa = PBXGroup; children = ( D03C1DF93EDC846D266769C0, ); path = DSInfoList; sourceTree = "<group>"; };
+		7256A9EEB49473253B45ADC3 = { isa = PBXGroup; children = ( 1178AD57EE39B5F9385558C2, ); path = DSLoader; sourceTree = "<group>"; };
+		3055F599857EFE32C81EA452 = { isa = PBXGroup; children = ( DCB0AB496FCA270CD5E5B58A, ); path = DSLoadingSkeletons; sourceTree = "<group>"; };
+		9ED889BC4C7D20B3C17E7783 = { isa = PBXGroup; children = ( BB994C88285C5AA58C749ED2, ); path = DSNumberedLine; sourceTree = "<group>"; };
+		17FAA206EC966E6B511A9EAF = { isa = PBXGroup; children = ( 9505CA1F0E855A8A7117481F, ); path = DSNumericalInputs; sourceTree = "<group>"; };
+		E6FAA43309A5888B89BEDB8A = { isa = PBXGroup; children = ( BF34CD17E37F19D88D98EE9F, ); path = DSPagination; sourceTree = "<group>"; };
+		8C9D9073A8069522FB9F2423 = { isa = PBXGroup; children = ( 088C46C961480FFF907E373E, ); path = DSProgressBar; sourceTree = "<group>"; };
+		92F54C6BD8ACB56A4EF7E6FB = { isa = PBXGroup; children = ( 0AE9C854E26F79A8EB4BBD3E, ); path = DSRadioButtons; sourceTree = "<group>"; };
+		23370D81E6D115DEBFC71853 = { isa = PBXGroup; children = ( E155996448800D38633A0F35, ); path = DSSectionList; sourceTree = "<group>"; };
+		B55BB5B8EF749631D3C62CB3 = { isa = PBXGroup; children = ( 6F973144DE716EDB043166B0, ); path = DSSlider; sourceTree = "<group>"; };
+		B2B90BE00CD5F276C3A980D1 = { isa = PBXGroup; children = ( 87B38701F49C0682A08A12DD, ); path = DSStepper; sourceTree = "<group>"; };
+		D40CA55F573DF081BB1F2410 = { isa = PBXGroup; children = ( EA3305452A8957184579BF55, ); path = DSTabs; sourceTree = "<group>"; };
+		CCFD80D8562FBC0044330A05 = { isa = PBXGroup; children = ( 3610299D30CF87337C5303D3, ); path = DSTags; sourceTree = "<group>"; };
+		F7B045A7026A172C98585E6D = { isa = PBXGroup; children = ( C230268A1CD3CB7A71EB060A, ); path = DSTextInputs; sourceTree = "<group>"; };
+		D48AAB722457F7BE978CC13F = { isa = PBXGroup; children = ( 879E51498C9157B3E5E46888, ); path = DSToggle; sourceTree = "<group>"; };
+		F514B984C8FAAC687CD2D13E = { isa = PBXGroup; children = ( 4DF8ED6DFA3DE70709115DFF, ); path = DSTooltips; sourceTree = "<group>"; };
+		2A3B4C5D6E7F8A9B0C1D2E3F = { isa = PBXGroup; children = ( A1B2C3D4E5F6A7B8C9D0E1F2, ); path = DSPromoCards; sourceTree = "<group>"; };
+		3A4B5C6D7E8F9A0B1C2D3E4F = { isa = PBXGroup; children = ( B2C3D4E5F6A7B8C9D0E1F2A3, ); path = DSCarouselNavigation; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C2E12C39F3640D2887C8AC4E = { isa = PBXNativeTarget; buildConfigurationList = 18906FECA2D155CA32A3CEBE; buildPhases = ( 7EE609159AC086BAB15FF998, A9E872B0C4F3AB11D258C39F, A2892AFC2D88060C0AA91373, ); buildRules = ( ); dependencies = ( ); name = DSDesignSystem; productName = DSDesignSystem; productReference = BD54D6553C728CF0A931EDF8; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A714FD6B079E972445851C7 = { isa = PBXProject; buildConfigurationList = 622013D7995FCF45560EF4B7; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ( en, Base, ); mainGroup = 0A85897F1A32FE9B91C081CD; productRefGroup = B88D7E26791946AEFDCC8BB7; projectDirPath = ""; projectRoot = ""; targets = ( C2E12C39F3640D2887C8AC4E, ); };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7EE609159AC086BAB15FF998 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( 5C530451EFB4A547653A417A, 1B658A4029E2A7C98ED07DAE, ED7A0032C73F6E0A6A77A329, BB7598B5E9625BB2944BEE59, 6D323B45741A3AA570A08C89, EB2E065F43B1593A08E66980, 5CE91009D2D551CB09644FAA, C3173C9F89EE1900416BED3B, 84976538B5714DFD8931E6A5, 467EC100BDC37E2B020A677C, 1809B972766F4235589125A9, 353B03FEEE7F8180F6F2B3DF, 1914F0EC8650507C77DFE3BC, 742D8E8E4146AEF6FB427FC2, 8D11D6410900ADB68A8D5E2C, DA47DF4AF9FBACC5CF771167, AFA3E45F976CA1800846743F, D5B6A0969BED270C77EA00C4, 37E71A3C398F9A715B15852A, 6080E564FADCFAE08C88874E, D3F8D7718454D4DDBB6B737D, D697E991444F1CF207C91D25, CC4784C97EF74728FEA3EC2C, B2EAD6CBF4C61A2C9ED0BA50, F139275D6B24B418AC2BF703, 290CCBC33C8CC821FE1A26DD, D5D7216487DAC7F02380A697, AA24604462ED776BB0A706F2, 736086A5DDA7712923F58065, DBA96916CA1A0DF4277BCB2C, 5A1A8CF3C9C999F461D052D9, 246C5FF7E15E2BD8F5B78C7F, 682AA928FC5236B86F7C5F71, 5E1A87CEDAB3189B7ACF7894, 850111408FF65309A9A508A2, FCD52B2927E4DA2ED1D448BA, 0567DE99F852261FF498F2E8, 1F2E3D4C5B6A7B8C9D0E1F2A, 2F3E4D5C6B7A8B9C0D1E2F3A, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A9E872B0C4F3AB11D258C39F = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A2892AFC2D88060C0AA91373 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( 95F893ABF8DE2704294E63B9, 13422BF251392DE8E43A0955, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6E78E6E5C5E1391B668FE9E0 = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; GCC_NO_COMMON_BLOCKS = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; }; name = Debug; };
+		D13E8D5B790666F2F9A8DB87 = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; GCC_NO_COMMON_BLOCKS = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-O"; ENABLE_NS_ASSERTIONS = NO; VALIDATE_PRODUCT = YES; }; name = Release; };
+		0846CD1C43B09781F83D7769 = { isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.ds.designsystem; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		F2E43808CEC6DCCCFC627C0C = { isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.ds.designsystem; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		622013D7995FCF45560EF4B7 = { isa = XCConfigurationList; buildConfigurations = ( 6E78E6E5C5E1391B668FE9E0, D13E8D5B790666F2F9A8DB87, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		18906FECA2D155CA32A3CEBE = { isa = XCConfigurationList; buildConfigurations = ( 0846CD1C43B09781F83D7769, F2E43808CEC6DCCCFC627C0C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 6A714FD6B079E972445851C7;
+}

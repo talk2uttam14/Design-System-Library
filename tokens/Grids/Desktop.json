@@ -1,0 +1,23 @@
+{
+  "Cols": {
+    "$extensions": {
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "dimension",
+    "$value": "12px"
+  },
+  "Gutter": {
+    "$extensions": {
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "dimension",
+    "$value": "24px"
+  },
+  "Margins": {
+    "$extensions": {
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "dimension",
+    "$value": "32px"
+  }
+}
